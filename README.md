@@ -3,7 +3,7 @@
 A classic 2048 puzzle game built with vanilla JavaScript using an object-oriented programming approach. The goal is to slide numbered tiles on a grid to combine them and create a tile with the number 2048.
 
 ## Live Preview
-[View Live Demo](https://your-username.github.io/js_2048_game/)
+[View Live Demo](https://kseniiavasylenko.github.io/js_2048_game/)
 
 ## Design Reference
 [Figma Design File](https://www.figma.com/)
